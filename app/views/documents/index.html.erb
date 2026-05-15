@@ -1,0 +1,10 @@
+<div>
+  <h1>Documents</h1>
+  <ul>
+    <% @documents.each do |document| %>
+     <li><%= document.title %></li>
+    <% end %>
+  </ul>
+</div>
+
+<%= link_to 'New Document', new_document_path %>
