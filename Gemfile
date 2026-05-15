@@ -47,7 +47,7 @@ gem 'active_storage_validations'
 gem 'pdf-reader'
 gem 'docx'
 gem 'rubocop-rails', require: false
-gem "ruby-openai"
+gem 'ruby_llm'
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
