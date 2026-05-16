@@ -1,6 +1,5 @@
 class Searcher
-  def self.vector_search(query)
-    query_embedding = EmbeddingGenerator.new(query).call
+  def self.find_nearest_chunks(query)
     Chunk.nearest_neighbors(:embedding, query_embedding, distance: "euclidean")
   end
 end

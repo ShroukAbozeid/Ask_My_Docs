@@ -8,3 +8,19 @@
 </div>
 
 <%= link_to 'New Document', new_document_path %>
+
+<div>
+  <h2>Ask a question</h2>
+  <%= form_with url: ask_documents_path, method: :post do %>
+    <div>
+      <%= label_tag :question, "Your Question" %><br>
+      <%= text_area_tag :question, nil, rows: 4, cols: 50 %>
+    </div>
+    <div>
+      <%= submit_tag "Ask" %>
+    </div>
+  <% end %>
+
+  <div id='answer'>
+  </div>
+</div>

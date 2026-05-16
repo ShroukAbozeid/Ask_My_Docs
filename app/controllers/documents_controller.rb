@@ -17,6 +17,14 @@ class DocumentsController < ApplicationController
     end
   end
 
+  def ask
+    coordinator = Coordinator.new(question: params[:question])
+    @answer = coordinator.call
+    respond_to do |format|
+      format.turbo_stream
+    end
+  end
+
   private
 
   def set_user
